@@ -2,7 +2,7 @@
 
 ### 🔐 Cybersecurity Engineering Student | Backend Developer | DevSecOps Enthusiast
 
-🎓 2nd-Year Engineering Student in **Systems, Networks & Information Security (SSIR)** at **TEK-UP University, Tunisia**.
+🎓 3nd-Year Engineering Student in **Systems, Networks & Information Security (SSIR)** at **TEK-UP University, Tunisia**.
 
 💻 Backend Developer with 4 years of experience building web and mobile applications.
 
