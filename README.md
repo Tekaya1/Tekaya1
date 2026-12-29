@@ -132,7 +132,7 @@ What draws me to Rust:
 
 - **Engineering Degree, SSIR**, TEK-UP University (2024 - present), first year completed with high honors
 - **Degree in Software Engineering & Information Systems**, Polytechnique Sousse (2020 - 2023), high honors
-- **RHCSA** (in preparation)
+- **RHCSA**
 - **Languages:** Arabic, French, English
 
 ---
