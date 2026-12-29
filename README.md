@@ -48,11 +48,7 @@
 
 **⚙️ DevSecOps & Cloud**
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,jenkins,githubactions,terraform,ansible](https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,jenkins,githubactions,terraform,ansible)" />
-&#x20; \<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)" />
-\</p>
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,jenkins,githubactions,terraform,ansible](https://skillicons.dev/icons?i=docker,kubernetes,aws,gitlab,jenkins,githubactions,terraform,ansible)" />   \<img src="[https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge\&logo=sonarqube\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)" /> \</p>
 
 **🗄️ Databases & Other Tools**
 
