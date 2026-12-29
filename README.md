@@ -2,7 +2,9 @@
 
 ### 🔐 Cybersecurity Engineering Student | Backend Developer | Rust Developer | DevSecOps Enthusiast
 
-🎓 3rd-Year Engineering Student in **Systems, Networks & Information Security (SSIR)** at **TEK-UP University, Tunisia**.
+🎓 Final-year Engineering Student in **Systems, Networks & Information Security (SSIR)** at **TEK-UP University, Tunisia** (expected graduation: 2027).
+
+🎯 **Seeking a final-year internship (PFE)** in SOC, infrastructure, application or cloud security.
 
 💻 Backend Developer with 4 years of experience building web and mobile applications.
 
@@ -23,6 +25,31 @@
 - 🤖 Interested in AI-powered cybersecurity and intelligent automation.
 - 🤝 Open to collaborating on cybersecurity, DevSecOps, Rust, and AI projects.
 - 📫 Reach me at: [ghassensecu@gmail.com](mailto:ghassensecu@gmail.com)
+
+---
+
+### 💼 Experience
+
+- **IT Infrastructure & Virtualization Intern**, TMI (06/2026 - 08/2026): deployed a High Availability OLVM cluster with redundant iSCSI storage, Veeam backups and Wazuh monitoring.
+- **Web Developer (part-time, remote)**, Wow Sante, Québec (12/2023 - 2025): automated employee scheduling, cutting the time spent on schedules by 85%.
+- **Mobile Developer**, OpenEye Consulting (05/2024 - 09/2024): built a personal shopping app with React Native and TypeScript.
+- **Web Developer**, Acoba (08/2023 - 09/2023): automated leave management with React, Node.js and MongoDB.
+- **Network Administration Intern**, Billcom Consulting (07/2022 - 08/2022): worked with firewalls and VPNs.
+- **IT Support Technician**, freelance (2016 - present): Windows, Windows Server and Linux systems.
+
+---
+
+### 📂 Featured Projects
+
+- 🛒 **SecureShop** (team of 4): STRIDE threat modeling and hardening of a Flask/PostgreSQL app. The team cut known dependency vulnerabilities from 37 to 0, with blocking security checks in GitLab CI/CD.
+- 🛰️ **Sentinel** (team): a platform auditing Active Directory, Windows, Linux and AWS security, with MITRE ATT&CK mapping and risk scoring.
+- 🧠 **Intelligent SOC Architecture**: Wazuh, TheHive, Cortex, MISP and n8n, plus a machine learning-based IDS.
+- 📡 **SOC / NIDS / HIDS Monitoring**: Wazuh and Suricata with Splunk dashboards and custom detection rules.
+- ☁️ **AWS Cloud Security Lab**: Zero Trust-based design, IAM and S3 audits, CloudTrail logging and SNS alerts.
+- 🔑 **Secure Authentication Platform**: Keycloak MFA (Passkeys, TOTP) with a private PKI and a custom provider.
+- 🏗️ **High Availability Infrastructure**: RHEL 9 with HAProxy and Keepalived failover.
+- 🪟 **WinSentinel**: Windows monitoring agent with detection rules mapped to MITRE ATT&CK.
+- 🔒 **File Vault**: Python, AES-256 encryption, HMAC integrity checks and TOTP login.
 
 ---
 
@@ -48,7 +75,7 @@ What draws me to Rust:
 **💻 Programming & Development**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,js,ts,python,nodejs,express,react,php,laravel,symfony,html,css,tailwind" />
+  <img src="https://skillicons.dev/icons?i=rust,js,ts,python,nodejs,express,react,php,laravel,symfony,html,css,tailwind,flask" />
 </p>
 
 **🔐 Cybersecurity & SOC**
@@ -62,6 +89,13 @@ What draws me to Rust:
   <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
 </p>
+
+**🧰 More**
+
+- **SOC:** ELK, Cortex, MISP, MITRE ATT&CK, Wireshark
+- **Infrastructure:** RHEL, Windows Server, Active Directory, OPNsense, pfSense, Oracle OLVM, TrueNAS, Veeam
+- **AppSec:** Semgrep, OWASP ZAP, Gitleaks, Checkov, pip-audit
+- **Identity:** Keycloak, PKI, TLS, WebAuthn
 
 **⚙️ DevSecOps & Cloud**
 
@@ -94,6 +128,15 @@ What draws me to Rust:
 
 ---
 
+### 🎓 Education & Certification
+
+- **Engineering Degree, SSIR**, TEK-UP University (2024 - present), first year completed with high honors
+- **Degree in Software Engineering & Information Systems**, Polytechnique Sousse (2020 - 2023), high honors
+- **RHCSA** (in preparation)
+- **Languages:** Arabic, French, English
+
+---
+
 ### 📊 GitHub Statistics
 
 <p align="center">
@@ -112,6 +155,9 @@ What draws me to Rust:
 <p align="left">
   <a href="https://github.com/tekaya1">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/ghassen-tekaya">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" />
   </a>
   <a href="https://twitter.com/tekaya18">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
